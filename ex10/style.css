@@ -1,0 +1,24 @@
+body {
+    font-family: Arial;
+    background-color: #eeeeee;
+    text-align: center;
+    padding: 50px;
+}
+
+.caixa {
+    background-color: white;
+    width: 500px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+#resultado {
+    margin-top: 20px;
+    line-height: 1.8;
+    }

@@ -1,0 +1,31 @@
+ body {
+    font-family: Arial;
+    background-color: #eeeeee;
+    padding: 30px;
+    }
+
+.caixa {
+    background-color: white;
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    }
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+    }
+
+#lista {
+    margin-top: 20px;
+    }
+
+#resultado {
+    margin-top: 20px;
+    font-weight: bold;
+    }
+
+li {
+    margin-bottom: 5px;
+    }
